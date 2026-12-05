@@ -1,0 +1,24 @@
+{
+  "identifier": "me.joshacd.nova.mdviewer",
+  "name": "MDViewer",
+  "organization": "Josha Chapman-Dodson",
+  "description": "View Markdown files with MDViewer.",
+  "version": "1.0.0",
+  "categories": ["commands"],
+  "license": "MIT",
+  "main": "main.js",
+  "activationEvents": ["onLanguage:markdown"],
+  "entitlements": {
+    "process": true
+  },
+
+  "commands": {
+    "editor": [
+      {
+        "title": "View in MDViewer",
+        "command": "mdviewer.openInMDViewer",
+        "when": "editorHasFocus && documentHasPath && editorSyntax == 'markdown'"
+      }
+    ]
+  }
+}
