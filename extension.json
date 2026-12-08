@@ -4,8 +4,11 @@
   "organization": "Josha Chapman-Dodson",
   "description": "View Markdown files with MDViewer.",
   "version": "1.0.0",
+  "bugs": "mailto:joshacd@gmail.com",
   "categories": ["commands"],
   "license": "MIT",
+  "repository": "https://github.com/joshacd/MDViewer.novaextension",
+  "bugs": "https://github.com/joshacd/MDViewer.novaextension/issues",
   "main": "main.js",
   "activationEvents": ["onLanguage:markdown"],
   "entitlements": {
